@@ -1,0 +1,21 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Éditeurs et environnements locaux
+.idea/
+.vscode/
+*.code-workspace
+
+# Fichiers temporaires et journaux
+*.tmp
+*.temp
+*.log
+~$*
+
+# Dépendances et sorties locales éventuelles
+node_modules/
+dist/
+coverage/
+

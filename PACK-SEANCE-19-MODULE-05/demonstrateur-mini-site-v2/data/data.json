@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m05-s17",
+    "titre": "Comprendre les fondations du Web",
+    "description": "Repérer le rôle de HTML, CSS et JavaScript dans une page professionnelle.",
+    "categorie": "Séance 17",
+    "niveau": "Fondation",
+    "lien": "",
+    "question": "Comment HTML, CSS et JavaScript se répartissent-ils le travail dans une page web ?",
+    "reponse": "HTML structure le contenu, CSS organise sa présentation et JavaScript ajoute les comportements interactifs."
+  },
+  {
+    "id": "m05-s18",
+    "titre": "Produire un mini-site V1",
+    "description": "Cadrer, structurer, styliser, activer, tester et documenter une première production.",
+    "categorie": "Séance 18",
+    "niveau": "Pratique",
+    "lien": "",
+    "question": "Pourquoi faut-il tester et documenter un mini-site V1 avant de le faire évoluer ?",
+    "reponse": "Les tests établissent une base fiable et la documentation permet de comprendre les choix avant toute nouvelle modification."
+  },
+  {
+    "id": "m05-s19",
+    "titre": "Piloter l’affichage avec JSON",
+    "description": "Charger des données avec fetch(), gérer les états et préparer la PWA statique.",
+    "categorie": "Séance 19",
+    "niveau": "Approfondissement",
+    "lien": "",
+    "question": "Quelles vérifications sont indispensables après un appel à fetch() ?",
+    "reponse": "Il faut contrôler le statut HTTP, convertir la réponse, valider la structure des données et gérer les états vide et erreur."
+  }
+]
