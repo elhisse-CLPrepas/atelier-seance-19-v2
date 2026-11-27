@@ -2,6 +2,10 @@
 
 **LN-IA · Module 05 · Édition du 27 novembre 2026 · Version source 2.0.0**
 
+[![Vérification et publication](https://github.com/elhisse-CLPrepas/atelier-seance-19-v2/actions/workflows/ci.yml/badge.svg)](https://github.com/elhisse-CLPrepas/atelier-seance-19-v2/actions/workflows/ci.yml)
+
+**[Ouvrir la PWA sur GitHub Pages](https://elhisse-clprepas.github.io/atelier-seance-19-v2/)** · [Dépôt V2](https://github.com/elhisse-CLPrepas/atelier-seance-19-v2) · [Guide de publication](docs/GITHUB-PAGES.md)
+
 Ce dépôt contient le démonstrateur PWA associé à l’atelier S19. La version active utilise Vite, Bootstrap local, des données JSON validées, sept scénarios, des cartes et flashcards accessibles, un service worker versionné et les ressources pratiques de la séance.
 
 Adresse cPanel communiquée par le pilote : **https://clprepas.com/atelier-seance-19-V2/**. Les changements locaux préparent une prochaine livraison ; ils ne constituent pas une mise à jour déjà transférée sur le serveur.

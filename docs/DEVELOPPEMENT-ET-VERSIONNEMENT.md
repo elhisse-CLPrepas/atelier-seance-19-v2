@@ -1,6 +1,6 @@
 # Développement et versionnement S19
 
-Ce dépôt Git est indépendant du dépôt de l’atelier principal. Son origine reste `https://github.com/elhisse-CLPrepas/atelier-seance-19.git`. Les sources de la version Vite sont à la racine ; le dossier `PACK-SEANCE-19-MODULE-05/` conserve le démonstrateur historique.
+Ce dépôt Git est indépendant du dépôt de l’atelier principal. Son remote `origin` est `https://github.com/elhisse-CLPrepas/atelier-seance-19-v2.git`. L’historique du clone initial `https://github.com/elhisse-CLPrepas/atelier-seance-19.git` est conservé ; les nouvelles productions sont publiées dans le dépôt V2. Les sources de la version Vite sont à la racine ; le dossier `PACK-SEANCE-19-MODULE-05/` conserve le démonstrateur historique.
 
 ## Reprendre un clone local ou distant
 
