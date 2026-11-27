@@ -19,3 +19,10 @@ node_modules/
 dist/
 coverage/
 
+# Configuration privée et livraisons locales reproductibles
+.env
+.env.*
+!.env.example
+releases/
+tmp/
+

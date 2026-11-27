@@ -1,4 +1,4 @@
-const CACHE_NAME = 'lnia-module05-seance19-v4';
+const CACHE_NAME = 'lnia-module05-seance19-v5';
 const APP_SHELL = [
   './',
   './index.html',

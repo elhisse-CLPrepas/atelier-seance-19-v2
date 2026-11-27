@@ -1,5 +1,7 @@
 # PACK LN-IA — Séance 19 du Module 05
 
+> **Archive pédagogique d’août 2026.** L’édition actuelle du 27 novembre 2026 dure 110 minutes. Pour le démonstrateur Vite/Bootstrap, le SEO et le versionnement Git, suivre le [README actif](../README.md). Les indications historiques ci-dessous sont conservées comme source.
+
 ## Statut
 
 PRÊT POUR VALIDATION HUMAINE

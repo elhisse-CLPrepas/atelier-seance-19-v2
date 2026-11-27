@@ -1,5 +1,7 @@
 # Préparation du déploiement cPanel
 
+> **Procédure historique.** La cible actuelle est `https://clprepas.com/atelier-seance-19-V2/`. Pour la version Vite, transférer le contenu de `dist/` selon le [guide actuel cPanel et SEO](../docs/DEPLOIEMENT-CPANEL-ET-SEO.md). Les chemins et le domaine proposés ci-dessous appartiennent à l’archive et ne doivent pas servir de cible actuelle.
+
 ## Cible proposée
 
 - Dossier serveur : `public_html/app-module-05/`

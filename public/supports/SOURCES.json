@@ -1,0 +1,74 @@
+[
+  {
+    "path": "assets/logo-LN-IA.png",
+    "source": "atelier-seance-19-v2/PACK-SEANCE-19-MODULE-05/demonstrateur-mini-site-v2/logo-LN-IA.png",
+    "sourceSha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "assets/images/cover-s20-m5.png",
+    "source": "atelier-seance-19-v2/PACK-SEANCE-19-MODULE-05/demonstrateur-mini-site-v2/assets/images/cover-s20-m5.png",
+    "sourceSha256": "459d0b8b9b752b2ce8dba8fb5c05f20bc6f75b20d156a475964f0eb5eb9ad9b7",
+    "sha256": "459d0b8b9b752b2ce8dba8fb5c05f20bc6f75b20d156a475964f0eb5eb9ad9b7"
+  },
+  {
+    "path": "assets/icons/icon-192.png",
+    "source": "atelier-seance-19-v2/PACK-SEANCE-19-MODULE-05/demonstrateur-mini-site-v2/assets/icons/icon-192.png",
+    "sourceSha256": "a525c3753feb361a86081779388be0c9be1e566d88e0ca57a61586953e5c305d",
+    "sha256": "a525c3753feb361a86081779388be0c9be1e566d88e0ca57a61586953e5c305d"
+  },
+  {
+    "path": "assets/icons/icon-512.png",
+    "source": "atelier-seance-19-v2/PACK-SEANCE-19-MODULE-05/demonstrateur-mini-site-v2/assets/icons/icon-512.png",
+    "sourceSha256": "56e26fae6686289618df86fa95438a772fd30091f854600f7cf59ddd35bb9dcd",
+    "sha256": "56e26fae6686289618df86fa95438a772fd30091f854600f7cf59ddd35bb9dcd"
+  },
+  {
+    "path": "data/data.json",
+    "source": "atelier-seance-19-v2/PACK-SEANCE-19-MODULE-05/demonstrateur-mini-site-v2/data/data.json",
+    "sourceSha256": "5bca154b5749f5d1a6f5f71d33e7a49da31d155cd45b20eb4854da5dcc5e14dd",
+    "sha256": "5bca154b5749f5d1a6f5f71d33e7a49da31d155cd45b20eb4854da5dcc5e14dd"
+  },
+  {
+    "path": "supports/INSTRUCTIONS-PARTICIPANTS-S19.md",
+    "source": "INSTRUCTIONS-PARTICIPANTS-S19.md",
+    "sourceSha256": "9797eeedd83fae3d35f9399f4860087d7e6ea5bdefb763afe4ea3dc11e0e19d5",
+    "sha256": "7439d9b398ce2410e15c6f2bb58e69a53f7a5a97a851f280592ad82c2aca635e"
+  },
+  {
+    "path": "supports/PROMPT-MAITRE-PRODUCTION-S19.md",
+    "source": "PROMPT-MAITRE-PRODUCTION-S19.md",
+    "sourceSha256": "f10de078a5abcdd00f79f8a904ad2f650c96bec53ee159fc65449b584e1c70e4",
+    "sha256": "5757d605b8c29a790e18f13d6eef10ea77de14e5fb7229b0c8cd2b5e42b3f497"
+  },
+  {
+    "path": "supports/AGENT.md",
+    "source": "AGENT.md",
+    "sourceSha256": "df1e12dd498e50a0bb02ed6b1a48b7c77318ce163b7ec3252c026c4db0d53603",
+    "sha256": "0be2ee27195553674befa1ea7140881b62783c4b7820c5c12af8d7ad3642e82b"
+  },
+  {
+    "path": "supports/guide-concepts-S19.pdf",
+    "source": "docs/guides/Guide-concepts-web-Atelier-S19-LN-IA-actualise.pdf",
+    "sourceSha256": "7fea41792237992052b365ec9b1de1c1b2ff5e5586733e8d5d11968f4fd81a5b",
+    "sha256": "7fea41792237992052b365ec9b1de1c1b2ff5e5586733e8d5d11968f4fd81a5b"
+  },
+  {
+    "path": "supports/guide-concepts-S19.docx",
+    "source": "docs/guides/Guide-concepts-web-Atelier-S19-LN-IA-avec-couverture.docx",
+    "sourceSha256": "f5fcd59e3d902cdb8b231120dd278f07694deaef1a4a186f9c9342f0d10f177e",
+    "sha256": "f5fcd59e3d902cdb8b231120dd278f07694deaef1a4a186f9c9342f0d10f177e"
+  },
+  {
+    "path": "supports/guide-concepts-original-S19.docx",
+    "source": "docs/guides/Guide-concepts-web-Atelier-S19-LN-IA.docx",
+    "sourceSha256": "0a88b75bbb46d0b456cedd3370a2f5fa02c068166dfdf1c65a1de806b8ba0699",
+    "sha256": "0a88b75bbb46d0b456cedd3370a2f5fa02c068166dfdf1c65a1de806b8ba0699"
+  },
+  {
+    "path": "supports/preuve-S19-reference.md",
+    "source": "05-EXEMPLES-CODE/mini-site-seance-19-V2/preuve-19-json-pwa.md",
+    "sourceSha256": "9b785392cf316ad8284ba919cb68b33d9589df30f4f87ff4c2a6a81d8720d36e",
+    "sha256": "70417eadaad0eab07a5cc5eb2418c918038d1a49f1055dd0bc00d0316a3db908"
+  }
+]

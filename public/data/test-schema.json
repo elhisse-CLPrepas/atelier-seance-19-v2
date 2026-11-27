@@ -1,0 +1,12 @@
+[
+  {
+    "id": "m05-s17",
+    "titre": 42,
+    "description": "Repérer le rôle de HTML, CSS et JavaScript dans une page professionnelle.",
+    "categorie": "Séance 17",
+    "niveau": "Fondation",
+    "lien": "",
+    "question": "Comment HTML, CSS et JavaScript se répartissent-ils le travail dans une page web ?",
+    "reponse": "HTML structure le contenu, CSS organise sa présentation et JavaScript ajoute les comportements interactifs."
+  }
+]

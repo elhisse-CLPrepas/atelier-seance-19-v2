@@ -1,5 +1,7 @@
 # Démonstrateur mini-site V2 — Séance 19
 
+> **Démonstrateur historique conservé.** La version active Vite/Bootstrap et sa procédure de déploiement sont décrites dans le [README du dépôt](../../README.md). Ce sous-dossier conserve son fonctionnement antérieur pour comparaison.
+
 ## Objectif
 
 Montrer le chargement et la validation d’un fichier JSON local avec `fetch()`, la génération dynamique de cartes et de flashcards, la gestion des quatre états et la préparation PWA.

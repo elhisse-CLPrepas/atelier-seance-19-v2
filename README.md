@@ -1,147 +1,69 @@
-# Atelier — Séance 19 du Module 05
+# S19 du mini-site à la PWA avec Vite et Bootstrap
 
-Pack pédagogique LN-IA consacré au passage d’un mini-site statique vers une mini-application pilotée par des données JSON et préparée pour devenir une Progressive Web App (PWA).
+**LN-IA · Module 05 · Édition du 27 novembre 2026 · Version source 2.0.0**
 
-La séance 19 du Challenge 100 Jours montre comment séparer les données de l’interface, les charger avec `fetch()`, gérer les principaux états d’affichage et préparer une application web au fonctionnement hors connexion.
+Ce dépôt contient le démonstrateur PWA associé à l’atelier S19. La version active utilise Vite, Bootstrap local, des données JSON validées, sept scénarios, des cartes et flashcards accessibles, un service worker versionné et les ressources pratiques de la séance.
 
-## Objectifs de la séance
+Adresse cPanel communiquée par le pilote : **https://clprepas.com/atelier-seance-19-V2/**. Les changements locaux préparent une prochaine livraison ; ils ne constituent pas une mise à jour déjà transférée sur le serveur.
 
-À la fin de la séance, le participant doit pouvoir :
+## Démarrer et construire
 
-- lire et modifier un fichier JSON ;
-- expliquer la séquence requête, réponse HTTP et conversion JSON ;
-- charger des données locales avec `fetch()` ;
-- afficher dynamiquement des cartes et des flashcards ;
-- gérer les états chargement, succès, vide et erreur ;
-- expliquer simplement les rôles d’une API, de CORS et de PHP ;
-- identifier le manifeste, le service worker et le cache d’une PWA ;
-- appliquer les contrôles essentiels avant un déploiement.
-
-## Contenu du dépôt
-
-| Élément | Rôle |
-|---|---|
-| `PACK-SEANCE-19-MODULE-05/00-LIRE-EN-PREMIER.md` | Point d’entrée et ordre d’utilisation du pack |
-| `01-CADRAGE-ET-DECISIONS.md` | Périmètre et décisions pédagogiques |
-| `02-GUIDE-FORMATEUR.md` | Déroulement chronométré sur 120 minutes |
-| `03-GUIDE-CANDIDAT.md` | Support destiné aux participants |
-| `04-PROMPTS-19-A-A-19-F.md` | Prompts guidant la production |
-| `05-web/preuve-19-approfondissement.md` | Preuve de réalisation à compléter |
-| `06-CONTROLE-QUALITE-ET-SECURITE.md` | Checklist technique, accessibilité et sécurité |
-| `07-MESSAGE-ANNONCE-WHATSAPP.md` | Message de communication de la séance |
-| `08-DEPLOIEMENT-CPANEL.md` | Procédure de préparation au déploiement |
-| `09-RAPPORT-DE-CONTROLE.md` | Résultats des vérifications déjà effectuées |
-| `demonstrateur-mini-site-v2/` | Application de démonstration HTML, CSS, JavaScript, JSON et PWA |
-| `SUPPORT-PROFESSIONNEL-SEANCE-19-MODULE-05-LN-IA.docx` | Support professionnel au format Word |
-| `PACK-SEANCE-19-MODULE-05-LN-IA-2026-08-03.zip` | Archive de diffusion du pack |
-
-## Lancer le démonstrateur
-
-Le mini-site doit être servi par HTTP. Il ne faut pas ouvrir `index.html` par double-clic, car le chargement avec `fetch()` pourrait alors être bloqué.
-
-Depuis PowerShell :
+Prérequis de développement : Node.js 22.12 ou supérieur et npm. Depuis ce dossier :
 
 ```powershell
-cd .\PACK-SEANCE-19-MODULE-05\demonstrateur-mini-site-v2
-python -m http.server 8080
+npm ci
+npm run dev
 ```
 
-Ouvrir ensuite :
+Ouvrir `http://127.0.0.1:5174/`. Pour contrôler la version construite et la PWA :
+
+```powershell
+npm run check
+npm run preview
+```
+
+Ouvrir `http://127.0.0.1:4174/`. Le mode développement ne crée pas de service worker. La construction produit `dist/`, autonome sur un serveur statique ; aucun Node.js n’est requis sur cPanel. Le double-clic ne remplace pas HTTP.
+
+Sous PowerShell, utiliser `npm.cmd` à la place de `npm` si la politique locale bloque le script `npm.ps1`.
+
+## Sources et sorties
 
 ```text
-http://localhost:8080/
+index.html                  structure et contenu principal
+src/main.js                 interactions et préparation PWA
+src/data.js                 contrat JSON et validation des liens
+src/styles.css              thème LN-IA après Bootstrap
+src/service-worker.js       worker construit avec les fichiers réels
+public/data/                données normales et simulations séparées
+public/assets/              images et icônes locales
+public/supports/            guide PDF/Word, prompts et preuve de référence
+public/manifest.webmanifest identité de l’application installable
+site.config.json            titre, URL canonique et indexation
+tools/                      SEO, construction, contrôle et livraison
+tests/                      contrats, cache et isolation des périmètres
+dist/                       distribution générée, ignorée par Git
+PACK-SEANCE-19-MODULE-05/    pack historique conservé
 ```
 
-Dans VS Code, l’extension Live Server peut également être utilisée.
+Les trois ressources de ce démonstrateur utilisent les champs français `id`, `titre`, `description`, `categorie`, `niveau`, `question`, `reponse`, `lien`. Le laboratoire commun de l’atelier utilise un autre contrat enrichi en anglais avec six ressources : leurs JSON ne sont pas interchangeables.
 
-Pour arrêter le serveur Python, revenir dans le terminal et utiliser `Ctrl+C`.
+## Manipuler et préparer S20
 
-### Démonstration PHP facultative
+Observer succès, vide, 404, JSON invalide, réponse non-tableau, schéma invalide et lien dangereux. Après chaque erreur, revenir au succès. Les filtres et les flashcards utilisent les données validées ; les textes sont insérés avec `textContent`.
 
-Le fichier `api.php` nécessite un serveur PHP et ne fonctionne pas avec le serveur statique Python :
+Dans l’aperçu de production, attendre la préparation du cache, puis tester le rechargement hors connexion. L’installation dépend du navigateur et de l’appareil. Une nouvelle version attend la commande du lecteur avant activation. Le cache est isolé par périmètre et son nom change avec le contenu construit.
 
-```powershell
-cd .\PACK-SEANCE-19-MODULE-05\demonstrateur-mini-site-v2
-php -S localhost:8080
-```
+Le parcours commun S19 reste centré sur JSON, HTTP et DOM ; cette PWA sert d’exemple pour observer installation, cache et mise à jour. En S20, conserver deux versions, faire essayer une tâche et motiver les corrections. Les résultats du laboratoire et les observations du participant restent distincts.
 
-PHP reste une ouverture pédagogique. Il n’est pas nécessaire au fonctionnement du démonstrateur principal.
+## Maintenir et versionner
 
-## Démonstration recommandée pendant la séance 19
+- [Développement, branches Git, CI et livraisons locales](docs/DEVELOPPEMENT-ET-VERSIONNEMENT.md).
+- [Déploiement cPanel, SEO, cache et retour arrière](docs/DEPLOIEMENT-CPANEL-ET-SEO.md).
+- [Sources des supports diffusés](public/supports/SOURCES.json).
+- [README historique avant modernisation](docs/README-HISTORIQUE-2026-08.md).
 
-Prévoir environ 55 minutes pour la partie manipulée principale :
+Ce dépôt conserve son propre historique Git et son origine GitHub. La CI vérifie et construit ; elle ne publie pas sur cPanel. Aucun commit, push ni transfert serveur n’est automatique dans les scripts locaux.
 
-1. Ouvrir `data/data.json` et expliquer le tableau, les objets, les clés et les valeurs.
-2. Ouvrir `js/app.js` et repérer `fetch()`, `response.ok` et `response.json()`.
-3. Démarrer le serveur local et afficher l’application.
-4. Montrer l’état de chargement puis l’état de succès.
-5. Tester les cartes et les flashcards à la souris puis au clavier.
-6. Remplacer temporairement le contenu de `data.json` par `[]` pour montrer l’état vide.
-7. Restaurer le JSON, puis modifier temporairement son chemin dans `app.js` pour provoquer une erreur 404.
-8. Montrer le message d’erreur et le bouton permettant de réessayer.
-9. Restaurer immédiatement tous les fichiers modifiés.
-10. Présenter `manifest.webmanifest`, `service-worker.js` et le cache dans les outils du navigateur.
-11. Activer le mode hors connexion, recharger la page et observer le comportement prévu.
-12. Faire compléter la preuve de réalisation par les participants.
+## Auteur et liens LN-IA
 
-Les API distantes, CORS, PHP et le déploiement doivent rester des explications courtes afin de préserver le temps consacré à la manipulation JSON et `fetch()`.
-
-## Préparation restant à faire avant la démonstration
-
-### Organisation
-
-- [ ] Confirmer la durée définitive de la séance : 120 minutes recommandées.
-- [ ] Désigner la personne qui réalise chaque manipulation.
-- [ ] Décider si `api.php` sera seulement expliqué ou réellement exécuté.
-- [ ] Préparer le mini-site V1 de la séance 18 pour effectuer la comparaison.
-- [ ] Distribuer ou rendre accessible le guide candidat et la preuve 19.
-
-### Environnement du formateur
-
-- [ ] Vérifier que Python ou Live Server démarre correctement avant l’arrivée des participants.
-- [ ] Ouvrir `http://localhost:8080/` et confirmer que toutes les ressources répondent.
-- [ ] Préparer les onglets `data.json`, `app.js`, `manifest.webmanifest` et `service-worker.js` dans l’éditeur.
-- [ ] Ouvrir les outils de développement du navigateur : Console, Réseau et Application.
-- [ ] Désactiver temporairement les extensions susceptibles de modifier ou bloquer la page.
-- [ ] Conserver une copie intacte des fichiers à restaurer après les scénarios d’erreur.
-
-### Tests à finaliser
-
-- [ ] Contrôler la page à 320 px de largeur sans défilement horizontal indésirable.
-- [ ] Inspecter le périmètre réel du service worker.
-- [ ] Tester le rechargement hors connexion après une première mise en cache.
-- [ ] Vérifier le manifeste et les icônes dans les outils du navigateur.
-- [ ] Rejouer successivement les scénarios succès, vide, erreur 404, JSON invalide et schéma invalide.
-- [ ] Confirmer le fonctionnement au clavier avec Tabulation, Entrée et Espace.
-- [ ] Noter le navigateur, sa version, le nom du testeur et la date dans le rapport de contrôle.
-
-### Plan de secours pour le jour de la séance
-
-- conserver l’archive ZIP et une copie intacte du démonstrateur ;
-- prévoir des captures d’écran des quatre états de l’interface ;
-- garder une version valide de `data.json` prête à être restaurée ;
-- si le service worker conserve une ancienne version, vider les données du site ou utiliser une fenêtre privée ;
-- si le réseau est indisponible, poursuivre avec le serveur local : le cœur de la séance ne dépend d’aucune API distante.
-
-## Statut du projet
-
-**Statut général : prêt pour validation humaine.**
-
-Les contrôles déterministes ont réussi : syntaxe JavaScript et PHP, validité du JSON et du manifeste, présence des ressources PWA, intégrité de l’archive et absence de secret détecté dans les fichiers textuels.
-
-Restent à confirmer manuellement avant toute démonstration ou publication :
-
-- l’affichage à 320 px ;
-- le périmètre du service worker ;
-- le rechargement hors connexion ;
-- la validation finale par le formateur.
-
-Le déploiement public n’est pas autorisé à ce stade. Le guide cPanel prépare l’opération, mais aucune publication ne doit être effectuée sans sauvegarde, URL cible confirmée, HTTPS actif et validation humaine.
-
-## Suite prévue
-
-La séance 20 prolongera ce travail : personnalisation des données, contrôle responsive final, validation des icônes PWA, tests d’installation et préparation au déploiement.
-
-## Principe LN-IA
-
-> L’IA propose le code. Le candidat l’explique. Le navigateur le teste. L’humain valide la publication.
+La rubrique « Auteur & LN-IA » relie la carte auteur publique, le projet LN-IA, CL Prépas, les réseaux sociaux et les contacts. Les adresses proviennent de `mon-dossier-challenge-Module05/05-AUTEUR-LN-IA` dans l’atelier parent ; elles sont intégrées aux deux interfaces (Vite et démonstrateur S20-M5) sans dépendance à un chemin Windows. Les destinations externes nécessitent Internet. Aucun message n’est envoyé automatiquement.

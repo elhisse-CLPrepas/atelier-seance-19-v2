@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "environment": "Chromium headless neuf, serveur HTTP local, deux périmètres, mode hors connexion réel",
+  "results": [
+    {
+      "name": "chargement visible puis données réelles",
+      "status": "passed",
+      "observation": "Trois ressources et trois flashcards après une requête HTTP."
+    },
+    {
+      "name": "Auteur LN-IA : navigation et dix liens de contact",
+      "status": "passed",
+      "observation": "Carte auteur, LN-IA, CL Prépas, réseaux et contacts accessibles sans envoi automatique."
+    },
+    {
+      "name": "SEO : URL exacte, titre, structure et JSON-LD",
+      "status": "passed",
+      "observation": "URL canonique cPanel, un titre principal et données structurées lisibles."
+    },
+    {
+      "name": "filtres et flashcards au clavier",
+      "status": "passed",
+      "observation": "Catégories filtrées, réponse ouverte avec Espace puis fermée avec Entrée."
+    },
+    {
+      "name": "sept scénarios et reprise du succès",
+      "status": "passed",
+      "observation": "Vide et cinq erreurs contrôlés, HTTP 404 réellement reçu, succès restauré après chaque cas."
+    },
+    {
+      "name": "texte reçu affiché sans interprétation HTML",
+      "status": "passed",
+      "observation": "La chaîne HTML reste du texte, aucun élément injecté."
+    },
+    {
+      "name": "écran étroit et menu Bootstrap",
+      "status": "passed",
+      "observation": "Aucun débordement horizontal à 320 px, menu ouvrable et refermable."
+    },
+    {
+      "name": "service worker et cache de production sous un sous-chemin",
+      "status": "passed",
+      "observation": "Périmètre correct, manifeste parsé sans erreur, cache réellement créé."
+    },
+    {
+      "name": "rechargement réel hors connexion et page de repli",
+      "status": "passed",
+      "observation": "Accueil, données et interactions disponibles hors ligne ; repli explicite pour une page inconnue."
+    },
+    {
+      "name": "mise à jour et isolation entre deux PWA du même domaine",
+      "status": "passed",
+      "observation": "Nouvelle version activée sur commande, ancien cache du périmètre supprimé, autre PWA et cache tiers conservés."
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Installation effective sur téléphone et déploiement cPanel non exécutés."
+  ]
+}
